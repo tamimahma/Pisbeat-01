@@ -1,0 +1,1113 @@
+/* ==========================================================
+   PISBEAT FLOW JOURNAL
+   Premium UI
+========================================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+
+--primary:#2F80ED;
+--secondary:#FF69B4;
+
+--pink:#FFE4F3;
+--purple:#EEE5FF;
+--blue:#E8F4FF;
+--green:#E9FFF2;
+--yellow:#FFF8D9;
+
+--text:#3A3A3A;
+
+--shadow:
+0 15px 35px rgba(0,0,0,.08);
+
+--radius:28px;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+color:var(--text);
+
+background:
+
+linear-gradient(
+180deg,
+#FFF7FC 0%,
+#FFFDFE 18%,
+#F4F8FF 55%,
+#EFFCF5 100%
+);
+
+min-height:100vh;
+
+padding:40px 18px;
+
+overflow-x:hidden;
+
+}
+
+/* ==========================================================
+HERO
+========================================================== */
+
+.hero{
+
+max-width:1200px;
+
+margin:auto;
+
+margin-bottom:45px;
+
+text-align:center;
+
+animation:fadeUp .8s ease;
+
+}
+
+.hero-content{
+
+background:
+
+linear-gradient(
+135deg,
+rgba(255,255,255,.75),
+rgba(255,255,255,.45)
+);
+
+backdrop-filter:blur(18px);
+
+border-radius:40px;
+
+padding:45px;
+
+box-shadow:var(--shadow);
+
+border:1px solid rgba(255,255,255,.6);
+
+}
+
+.logo{
+
+width:125px;
+
+margin-bottom:18px;
+
+transition:.35s;
+
+}
+
+.logo:hover{
+
+transform:scale(1.05);
+
+}
+
+.hero h1{
+
+font-size:3.4rem;
+
+font-weight:800;
+
+color:#1E5FAF;
+
+letter-spacing:2px;
+
+line-height:1;
+
+}
+
+.hero h2{
+
+margin-top:8px;
+
+font-size:2rem;
+
+font-weight:600;
+
+color:#FF63AE;
+
+}
+
+.tagline{
+
+margin-top:16px;
+
+font-size:1rem;
+
+font-style:italic;
+
+color:#777;
+
+}
+
+/* ==========================================================
+CARD
+========================================================== */
+
+.card{
+
+max-width:1100px;
+
+margin:28px auto;
+
+padding:32px;
+
+border-radius:32px;
+
+background:
+
+rgba(255,255,255,.82);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.7);
+
+box-shadow:
+
+0 12px 30px rgba(0,0,0,.07);
+
+animation:fadeUp .7s ease;
+
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+
+0 18px 45px rgba(0,0,0,.10);
+
+}
+
+.card h3{
+
+font-size:1.55rem;
+
+font-weight:700;
+
+margin-bottom:22px;
+
+color:#1E5FAF;
+
+}
+
+.section-title p{
+
+margin-top:8px;
+
+color:#777;
+
+line-height:1.6;
+
+}
+
+/* ==========================================================
+FORM
+========================================================== */
+
+.form-grid{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(230px,1fr));
+
+gap:22px;
+
+margin-top:18px;
+
+}
+
+label{
+
+display:flex;
+
+flex-direction:column;
+
+gap:10px;
+
+font-weight:500;
+
+font-size:.95rem;
+
+}
+
+input,
+select,
+textarea{
+
+font-family:'Poppins',sans-serif;
+
+padding:15px 18px;
+
+border-radius:18px;
+
+border:2px solid transparent;
+
+background:#F8F9FD;
+
+font-size:15px;
+
+transition:.3s;
+
+outline:none;
+
+}
+
+textarea{
+
+resize:vertical;
+
+min-height:120px;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+border-color:#66B5FF;
+
+background:white;
+
+box-shadow:
+
+0 0 0 5px rgba(102,181,255,.18);
+
+}
+
+/* ==========================================================
+CONSENT
+========================================================== */
+
+.consent{
+
+margin-top:25px;
+
+display:flex;
+
+flex-direction:row;
+
+align-items:flex-start;
+
+gap:14px;
+
+background:
+
+linear-gradient(
+135deg,
+#FFF7FB,
+#F6F9FF
+);
+
+padding:18px 22px;
+
+border-radius:18px;
+
+border:1px solid #F0F0F0;
+
+}
+
+.consent input{
+
+width:20px;
+
+height:20px;
+
+margin-top:2px;
+
+cursor:pointer;
+
+}
+
+.consent span{
+
+line-height:1.6;
+
+font-size:.95rem;
+
+color:#555;
+
+}
+
+/* ==========================================================
+ANIMATION
+========================================================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* ==========================================================
+   COLORING STUDIO
+========================================================== */
+
+.toolbar{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+gap:14px;
+
+margin:30px 0;
+
+padding:18px;
+
+border-radius:22px;
+
+background:
+
+linear-gradient(
+135deg,
+#FFF0F8,
+#EEF5FF,
+#EDFFF5
+);
+
+border:1px solid rgba(255,255,255,.8);
+
+box-shadow:
+0 8px 20px rgba(0,0,0,.06);
+
+}
+
+.toolbar button{
+
+border:none;
+
+outline:none;
+
+cursor:pointer;
+
+padding:13px 22px;
+
+border-radius:16px;
+
+background:white;
+
+font-family:'Poppins',sans-serif;
+
+font-size:15px;
+
+font-weight:600;
+
+color:#444;
+
+transition:.28s;
+
+box-shadow:
+
+0 6px 15px rgba(0,0,0,.08);
+
+}
+
+.toolbar button:hover{
+
+transform:translateY(-3px);
+
+background:#2F80ED;
+
+color:white;
+
+}
+
+.toolbar button:active{
+
+transform:scale(.96);
+
+}
+
+/* ==========================================================
+PALETTE
+========================================================== */
+
+.palette-area{
+
+margin-top:28px;
+
+margin-bottom:25px;
+
+text-align:center;
+
+}
+
+.palette-title{
+
+font-weight:600;
+
+font-size:1rem;
+
+margin-bottom:16px;
+
+color:#666;
+
+}
+
+#palette{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:16px;
+
+}
+
+.color{
+
+width:52px;
+
+height:52px;
+
+border-radius:50%;
+
+border:4px solid white;
+
+cursor:pointer;
+
+transition:.25s;
+
+box-shadow:
+
+0 6px 18px rgba(0,0,0,.12);
+
+}
+
+.color:hover{
+
+transform:scale(1.12);
+
+}
+
+.color.selected{
+
+transform:scale(1.18);
+
+border:4px solid #2F80ED;
+
+box-shadow:
+
+0 0 0 6px rgba(47,128,237,.18);
+
+}
+
+/* ==========================================================
+SVG AREA
+========================================================== */
+
+.svg-container{
+
+margin-top:30px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:28px;
+
+border-radius:28px;
+
+background:
+
+linear-gradient(
+180deg,
+white,
+#FAFBFF
+);
+
+border:2px dashed #DDEBFF;
+
+box-shadow:
+
+inset 0 0 25px rgba(0,0,0,.03);
+
+}
+
+#coloringSVG{
+
+width:100%;
+
+max-width:720px;
+
+height:auto;
+
+display:block;
+
+}
+
+/* ketika svg berhasil dimuat */
+
+#coloringSVG svg{
+
+width:100%;
+
+height:auto;
+
+}
+
+/* ==========================================================
+FLOW METER
+========================================================== */
+
+.flow-text{
+
+text-align:center;
+
+margin-bottom:20px;
+
+color:#666;
+
+}
+
+.flow-meter{
+
+display:flex;
+
+justify-content:center;
+
+gap:10px;
+
+margin-top:10px;
+
+}
+
+.star{
+
+font-size:2.5rem;
+
+cursor:pointer;
+
+user-select:none;
+
+transition:.25s;
+
+color:#D8D8D8;
+
+}
+
+.star:hover{
+
+transform:scale(1.18);
+
+}
+
+.star.active{
+
+color:#FFD54F;
+
+text-shadow:
+
+0 0 14px rgba(255,213,79,.7);
+
+}
+
+.star.hover{
+
+color:#FFD54F;
+
+}
+
+/* ==========================================================
+SVG CURSOR
+========================================================== */
+
+svg path,
+svg polygon,
+svg rect,
+svg ellipse,
+svg circle{
+
+cursor:pointer;
+
+transition:
+fill .2s ease,
+transform .2s ease;
+
+}
+
+svg path:hover,
+svg polygon:hover,
+svg rect:hover,
+svg ellipse:hover,
+svg circle:hover{
+
+opacity:.92;
+
+}
+/* ==========================================================
+   COLOR STORY
+========================================================== */
+
+#analysisResult{
+
+margin-top:20px;
+
+padding:30px;
+
+border-radius:24px;
+
+background:
+linear-gradient(
+135deg,
+#FFF6FB,
+#F3F8FF
+);
+
+border:1px solid rgba(255,255,255,.8);
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.05);
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.story-icon{
+
+font-size:3.5rem;
+
+margin-bottom:15px;
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+#analysisResult h4{
+
+font-size:1.4rem;
+
+color:#2F80ED;
+
+margin-bottom:12px;
+
+}
+
+#analysisResult p{
+
+line-height:1.8;
+
+color:#666;
+
+}
+
+/* ==========================================================
+REFLECTION
+========================================================== */
+
+.card textarea{
+
+margin-top:5px;
+
+}
+
+.card textarea::placeholder{
+
+color:#A5A5A5;
+
+}
+
+.card input::placeholder{
+
+color:#A5A5A5;
+
+}
+
+/* ==========================================================
+SAVE BUTTON
+========================================================== */
+
+.save-section{
+
+max-width:1100px;
+
+margin:45px auto;
+
+text-align:center;
+
+}
+
+#saveBtn{
+
+padding:18px 45px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-family:'Poppins',sans-serif;
+
+font-size:17px;
+
+font-weight:700;
+
+color:white;
+
+background:
+
+linear-gradient(
+135deg,
+#FF69B4,
+#8C7BFF
+);
+
+box-shadow:
+0 15px 35px rgba(255,105,180,.25);
+
+transition:.3s;
+
+}
+
+#saveBtn:hover{
+
+transform:
+translateY(-4px)
+scale(1.03);
+
+box-shadow:
+0 22px 45px rgba(255,105,180,.35);
+
+}
+
+#saveBtn:active{
+
+transform:scale(.97);
+
+}
+
+#statusMessage{
+
+margin-top:18px;
+
+font-weight:600;
+
+color:#2F80ED;
+
+min-height:24px;
+
+}
+
+/* ==========================================================
+MUSIC BUTTON
+========================================================== */
+
+.music-btn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:65px;
+
+height:65px;
+
+border:none;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:26px;
+
+background:
+
+linear-gradient(
+135deg,
+#FF7FBF,
+#7F8CFF
+);
+
+color:white;
+
+box-shadow:
+
+0 15px 35px rgba(0,0,0,.18);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+.music-btn:hover{
+
+transform:
+
+scale(1.08)
+rotate(8deg);
+
+}
+
+.music-btn:active{
+
+transform:scale(.95);
+
+}
+
+/* ==========================================================
+SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#C8D7FF;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#F7F9FF;
+
+}
+
+/* ==========================================================
+RESPONSIVE
+========================================================== */
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:2.8rem;
+
+}
+
+.hero h2{
+
+font-size:1.7rem;
+
+}
+
+.card{
+
+padding:24px;
+
+}
+
+.toolbar{
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+
+padding:18px;
+
+}
+
+.hero-content{
+
+padding:30px 20px;
+
+}
+
+.hero h1{
+
+font-size:2.3rem;
+
+}
+
+.hero h2{
+
+font-size:1.4rem;
+
+}
+
+.card{
+
+padding:20px;
+
+border-radius:24px;
+
+}
+
+.form-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.toolbar{
+
+flex-direction:column;
+
+}
+
+.toolbar button{
+
+width:100%;
+
+}
+
+#palette{
+
+gap:12px;
+
+}
+
+.color{
+
+width:44px;
+
+height:44px;
+
+}
+
+.svg-container{
+
+padding:15px;
+
+}
+
+.star{
+
+font-size:2rem;
+
+}
+
+.music-btn{
+
+width:58px;
+
+height:58px;
+
+right:18px;
+
+bottom:18px;
+
+font-size:22px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero{
+
+margin-bottom:25px;
+
+}
+
+.logo{
+
+width:90px;
+
+}
+
+.hero h1{
+
+font-size:2rem;
+
+}
+
+.hero h2{
+
+font-size:1.2rem;
+
+}
+
+.tagline{
+
+font-size:.9rem;
+
+}
+
+.card h3{
+
+font-size:1.25rem;
+
+}
+
+#saveBtn{
+
+width:100%;
+
+}
+
+}
+
+/* ==========================================================
+ANIMATION
+========================================================== */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}

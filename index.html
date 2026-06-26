@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PISBEAT | Flow Journal</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<header class="hero">
+
+<div class="hero-content">
+
+<img
+src="logo.png"
+class="logo"
+alt="PISBEAT Logo"
+>
+
+<h1>PISBEAT</h1>
+
+<h2>Flow Journal</h2>
+
+<p class="tagline">
+Where Colors Find Their Flow
+</p>
+
+</div>
+
+</header>
+
+<!-- ========================= -->
+<!-- USER INFO -->
+<!-- ========================= -->
+
+<section class="card">
+
+<h3>✨ Start Your Flow</h3>
+
+<div class="form-grid">
+
+<label>
+
+Name *
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required
+>
+
+</label>
+
+<label>
+
+Email
+
+<input
+type="email"
+id="email"
+placeholder="example@email.com"
+>
+
+</label>
+
+<label>
+
+Age Group
+
+<select id="ageGroup">
+
+<option value="">Select</option>
+
+<option>Under 15</option>
+
+<option>15-18</option>
+
+<option>19-22</option>
+
+<option>23-30</option>
+
+<option>30+</option>
+
+</select>
+
+</label>
+
+<label>
+
+Status
+
+<select id="status">
+
+<option value="">Select</option>
+
+<option>Student</option>
+
+<option>College Student</option>
+
+<option>Employee</option>
+
+<option>Entrepreneur</option>
+
+<option>Freelancer</option>
+
+<option>Other</option>
+
+</select>
+
+</label>
+
+</div>
+
+<label class="consent">
+
+<input
+type="checkbox"
+id="consent"
+>
+
+<span>
+
+I agree to contribute my reflection data for
+PISBEAT research and development.
+
+</span>
+
+</label>
+
+</section>
+
+<!-- ========================= -->
+<!-- COLORING STUDIO -->
+<!-- ========================= -->
+
+<section class="card">
+
+<div class="section-title">
+
+<h3>🎨 Coloring Studio</h3>
+
+<p>
+Choose a color, then click a section of the illustration.
+</p>
+
+</div>
+
+<!-- Toolbar -->
+
+<div class="toolbar">
+
+<button id="undoBtn">
+
+↶ Undo
+
+</button>
+
+<button id="redoBtn">
+
+↷ Redo
+
+</button>
+
+<button id="resetBtn">
+
+🗑 Reset
+
+</button>
+
+<button id="downloadBtn">
+
+⬇ Download
+
+</button>
+
+</div>
+
+<!-- Color Picker -->
+
+<div class="palette-area">
+
+<div class="palette-title">
+
+Choose Your Flow Color
+
+</div>
+
+<div id="palette">
+
+<button class="color" data-color="#ff6fae" style="background:#ff6fae"></button>
+
+<button class="color" data-color="#ff8a65" style="background:#ff8a65"></button>
+
+<button class="color" data-color="#ffd54f" style="background:#ffd54f"></button>
+
+<button class="color" data-color="#81c784" style="background:#81c784"></button>
+
+<button class="color" data-color="#4dd0e1" style="background:#4dd0e1"></button>
+
+<button class="color" data-color="#64b5f6" style="background:#64b5f6"></button>
+
+<button class="color" data-color="#9575cd" style="background:#9575cd"></button>
+
+<button class="color" data-color="#795548" style="background:#795548"></button>
+
+<button class="color" data-color="#ffffff" style="background:#ffffff"></button>
+
+<button class="color" data-color="#000000" style="background:#000000"></button>
+
+</div>
+
+</div>
+
+<!-- SVG -->
+
+<div class="svg-container">
+
+<object
+
+id="coloringSVG"
+
+data="coloring.svg"
+
+type="image/svg+xml">
+
+</object>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FLOW METER -->
+<!-- ========================= -->
+
+<section class="card">
+
+<h3>⭐ Flow Meter</h3>
+
+<p class="flow-text">
+
+How immersed were you today?
+
+</p>
+
+<div class="flow-meter">
+
+<span
+class="star"
+data-value="1"
+>★</span>
+
+<span
+class="star"
+data-value="2"
+>★</span>
+
+<span
+class="star"
+data-value="3"
+>★</span>
+
+<span
+class="star"
+data-value="4"
+>★</span>
+
+<span
+class="star"
+data-value="5"
+>★</span>
+
+</div>
+
+<input
+type="hidden"
+id="flowRating"
+value=""
+>
+
+</section>
+
+<!-- ========================= -->
+<!-- COLOR STORY -->
+<!-- ========================= -->
+
+<section class="card">
+
+<h3>
+
+🌈 Color Story
+
+</h3>
+
+<div id="analysisResult">
+
+<div class="story-icon">
+
+🎨
+
+</div>
+
+<h4>
+
+Start Coloring
+
+</h4>
+
+<p>
+
+Your emotional color story will appear here
+after you finish coloring.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- REFLECTION -->
+<!-- ========================= -->
+
+<section class="card">
+
+<h3>
+
+📖 Reflection Corner
+
+</h3>
+
+<label>
+
+Artwork Title
+
+<input
+type="text"
+id="artworkTitle"
+placeholder="Give your artwork a title..."
+>
+
+</label>
+
+<label>
+
+Mood Flow
+
+<select id="mood">
+
+<option value="">Select Mood</option>
+
+<option>🌈 Energized</option>
+
+<option>🌱 Growing</option>
+
+<option>🌊 Calm</option>
+
+<option>☁️ Unsure</option>
+
+<option>🌙 Tired</option>
+
+</select>
+
+</label>
+
+<label>
+
+Why did you choose these colors?
+
+<textarea
+id="reflectionAnswer"
+rows="5"
+placeholder="Share your thoughts..."
+></textarea>
+
+</label>
+
+<label>
+
+🌱 Gratitude Corner
+
+<textarea
+id="gratitude"
+rows="4"
+placeholder="What are you grateful for today?"
+></textarea>
+
+</label>
+
+<label>
+
+📔 Reflection Diary
+
+<textarea
+id="diary"
+rows="8"
+placeholder="Write your journal..."
+></textarea>
+
+</label>
+
+</section>
+
+<!-- ========================= -->
+<!-- SAVE -->
+<!-- ========================= -->
+
+<section class="save-section">
+
+<button id="saveBtn">
+
+🌈 Save My Flow
+
+</button>
+
+<p id="statusMessage"></p>
+
+</section>
+
+<!-- ========================= -->
+<!-- MUSIC -->
+<!-- ========================= -->
+
+<audio
+id="bgMusic"
+loop
+>
+
+<source
+src="music.mp3"
+type="audio/mpeg"
+>
+
+</audio>
+
+<button
+id="musicBtn"
+class="music-btn"
+title="Toggle Music"
+>
+
+🔊
+
+</button>
+
+<!-- ========================= -->
+<!-- CONFIG -->
+<!-- ========================= -->
+
+<script>
+
+const APPS_SCRIPT_URL="https://script.google.com/macros/s/AKfycbx6Ewowb9SvTo4g-GQubcXIQLFU90DbDEEiJ9Qz7wa9zHZmzxyJLvHtj-JuwLRqfIdH/exec";
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
